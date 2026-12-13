@@ -1,12 +1,14 @@
+package etapaConstrucao;
+
 public class PlantaCasa {
 
     //ATRIBUTOS
 
-    int metragem;
-    int numeroQuartos;
-    int numeroBanheiros;
-    String cor;
-    String mateiral;
+    public int metragem;
+    public int numeroQuartos;
+    public int numeroBanheiros;
+    public String cor;
+    public String mateiral;
 
     //Atribuindo as funções - Ordens
     public void contruir() {
@@ -20,6 +22,10 @@ public class PlantaCasa {
 
     public void pintar() {
         System.out.println("A casa foi pintada de: " + cor);
+    }
+
+    public int somarMetragem(){
+        return metragem * numeroBanheiros + numeroQuartos;
     }
 
 
