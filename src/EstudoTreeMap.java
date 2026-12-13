@@ -18,6 +18,7 @@ public class EstudoTreeMap {
         }
 
         System.out.println("Primeira chave: " + notasAlunos.firstKey());
+
         System.out.println("Primeira chave: " + notasAlunos.lastKey());
     }
 }
