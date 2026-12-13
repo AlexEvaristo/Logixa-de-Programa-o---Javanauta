@@ -1,4 +1,4 @@
-# Lógica de Programação com Java — Javanauta
+# Lógica de Programação com Java — Javanauta 2026
 
 Repositório dedicado aos meus estudos iniciais de **Lógica de Programação com Java** no curso do **Javanauta**, utilizando o **IntelliJ IDEA** como ambiente de desenvolvimento.
 
