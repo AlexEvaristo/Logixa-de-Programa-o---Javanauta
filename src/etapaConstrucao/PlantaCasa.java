@@ -24,7 +24,7 @@ public class PlantaCasa implements Construcao{
     //Anotação
     @Override
     public void pintar(String cor) {
-        System.out.println("\\\\\\\\\\pintando a casa com a cor : " + cor);
+        System.out.println("pintando a casa com a cor : " + cor);
     }
 
     @Override
